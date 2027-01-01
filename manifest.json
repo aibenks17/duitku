@@ -1,0 +1,18 @@
+{
+  "name": "DompetKu — Catat Keuangan Pribadi",
+  "short_name": "DompetKu",
+  "description": "Aplikasi pencatat keuangan pribadi terlengkap: multi-dompet, anggaran, target, tagihan, utang/piutang, aset, split bill, dan kalkulator.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F5F7F5",
+  "theme_color": "#0D6E52",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
